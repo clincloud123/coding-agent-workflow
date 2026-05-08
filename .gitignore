@@ -1,0 +1,10 @@
+﻿.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+agent_workspace/
+.agent_logs/
+workflow_summary.json
